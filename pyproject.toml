@@ -1,0 +1,28 @@
+[project]
+name = "speakify"
+version = "0.1.0"
+description = "Convert audio to text, translate text to text and convert text to audio"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "openai-whisper>=20231117",
+    "torch>=2.1.0",
+    "torchaudio>=2.1.0",
+    "transformers>=4.35.0",
+    "python-multipart>=0.0.6",
+    "pydantic>=2.5.0",
+    "voxcpm>=1.0.4",
+    "soundfile>=0.12.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "pytest-asyncio>=0.21.0",
+    "httpx>=0.25.0",
+    "ruff>=0.1.0",
+    "mypy>=1.7.0",
+]
